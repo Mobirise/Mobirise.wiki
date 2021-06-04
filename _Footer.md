@@ -1,0 +1,1 @@
+All copy right for mobirise
